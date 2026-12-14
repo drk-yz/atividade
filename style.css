@@ -7,7 +7,7 @@ body {
  
 /* Cabeçalho */ 
 header { 
-    background-color: #12345a; 
+    background-color: #12345a;
     color: white; 
     text-align: center; 
     padding: 30px; 
@@ -31,11 +31,7 @@ section {
 h2 { 
     color: #12345a; 
 } 
-None 
-None 
-None 
-None 
- 
+
 /* Rodapé */ 
 footer { 
     background-color: #12345a; 
